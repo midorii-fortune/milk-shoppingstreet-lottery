@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MILK商店街 福引所</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="lottery-page">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="sun-glow" aria-hidden="true"></div>
+      <div class="flower flower-a" aria-hidden="true"></div>
+      <div class="flower flower-b" aria-hidden="true"></div>
+      <div class="sparkle-field" aria-hidden="true">
+        <span></span><span></span><span></span><span></span><span></span>
+      </div>
+
+      <header class="shop-header">
+        <div class="wood-sign">
+          <h1 id="page-title">MILK商店街 福引所</h1>
+        </div>
+        <p class="subtitle">元気の出るアイテムしか当たらない福引所</p>
+        <p class="intro">ハズレなし！<br>必ず元気になれるものが当たります♪</p>
+      </header>
+
+      <div class="game-stage">
+        <aside class="guide" aria-label="MILK研究員の案内">
+          <img class="guide-character" src="assets/milk-guide-cat.png" alt="MILKエプロンの案内役">
+          <p>いらっしゃいませ。今日の元気を、くるっと引いてみましょう。</p>
+        </aside>
+
+        <section class="machine-panel" aria-label="福引ゲーム">
+          <div class="lottery-machine" id="lottery-machine" aria-hidden="true">
+            <div class="machine-top">
+              <span class="top-star">★</span>
+              <span class="top-label">MILK</span>
+            </div>
+            <div class="machine-body">
+              <div class="window">
+                <div class="balls">
+                  <span></span><span></span><span></span><span></span><span></span>
+                </div>
+              </div>
+              <div class="handle" id="handle">
+                <span></span>
+              </div>
+              <div class="spout"></div>
+            </div>
+            <div class="machine-base">福引所</div>
+          </div>
+
+          <button class="draw-button" id="draw-button" type="button">福引を回す</button>
+          <p class="status-text" id="status-text" aria-live="polite">ボタンを押すと景品が出てきます。</p>
+        </section>
+
+        <section class="result-card" id="result-card" aria-live="polite" hidden>
+          <div class="rare-ribbon" id="rare-ribbon" hidden>特賞</div>
+          <div class="prize-image" id="prize-image" aria-hidden="true"></div>
+          <p class="prize-category" id="prize-category"></p>
+          <h2 id="prize-name"></h2>
+          <p id="prize-description"></p>
+          <button class="again-button" id="again-button" type="button">もう一回引く</button>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
